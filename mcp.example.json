@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "autocad": {
+      "command": "C:/Users/YM/WorkBuddy AI/2026-12-17-16-51-44/.venv/Scripts/python.exe",
+      "args": ["-u", "C:/Users/YM/WorkBuddy AI/2026-12-17-16-51-44/server.py"],
+      "cwd": "C:/Users/YM/WorkBuddy AI/2026-12-17-16-51-44"
+    }
+  }
+}

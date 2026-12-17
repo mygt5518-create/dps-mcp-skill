@@ -1,0 +1,10 @@
+# Keep generated artifacts, Python environments and local configs out of version control.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+artifacts/
+.mcp.json
+build/
+dist/
+*.egg-info/

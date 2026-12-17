@@ -1,0 +1,3 @@
+# FastMCP (legacy import path mcp.server.fastmcp) requires the v1 SDK.
+mcp>=1.27,<2
+pywin32>=311

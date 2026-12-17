@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autocad-mcp"
+version = "0.1.0"
+description = "Local AutoCAD 2026 MCP server using Python FastMCP and COM"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.27,<2", "pywin32>=311"]
+
+[project.scripts]
+autocad-mcp = "autocad_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["autocad_mcp*"]
